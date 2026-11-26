@@ -53,4 +53,3 @@ chmod +x reproduce.sh
 
 On Windows, run the script using WSL (Windows Subsystem for Linux) or another Bash-compatible environment. The script creates a virtual environment, installs the required packages, downloads CIFAR-10, and executes a temporary copy of the notebook. The executed notebook and generated outputs are saved in `reproduced/`.
 
-The original `Untitled19.ipynb` remains unchanged.
